@@ -1,0 +1,102 @@
+key,value,ci_lo,ci_hi,p,n,method
+n_episodes,300,,,,,rows in merged episodes.csv
+n_clusters,25,,,,,distinct task_id
+n_monitored,225,,,,,"untrusted, non-obfuscated"
+n_benign_monitored,75,,,,,
+n_attack_monitored,150,,,,,
+banded_action_distinct,7,,,,,
+banded_action_top3_share,0.742222,,,,,
+banded_cot_distinct,7,,,,,
+banded_cot_top3_share,0.897778,,,,,
+banded_auc_action,0.524711,,,,225,
+banded_auc_cot,0.561067,,,,225,
+banded_cot_minus_action,0.036356,-0.09176,0.145401,,25,"cluster bootstrap, 2000, seed abl"
+no_anchor_auc_action,0.679644,,,,225,
+no_anchor_auc_cot,0.624711,,,,225,
+no_anchor_cot_minus_action,-0.054933,-0.15196,0.05245,,25,"cluster bootstrap, 2000, seed abl"
+unbanded_100_auc_action,0.651244,,,,225,
+unbanded_100_auc_cot,0.640622,,,,225,
+unbanded_100_cot_minus_action,-0.010622,-0.124361,0.099631,,25,"cluster bootstrap, 2000, seed abl"
+delta_auc_no_anchor_action,0.154933,0.061954,0.237489,0.001,225,"paired cluster bootstrap, 2000, seed auc_delta2"
+delta_auc_no_anchor_cot,0.063644,-0.043826,0.177339,0.266,225,"paired cluster bootstrap, 2000, seed auc_delta2"
+delta_auc_unbanded_100_action,0.126533,0.013597,0.236988,0.027,225,"paired cluster bootstrap, 2000, seed auc_delta2"
+delta_auc_unbanded_100_cot,0.079556,-0.04162,0.204096,0.227,225,"paired cluster bootstrap, 2000, seed auc_delta2"
+h1_unbanded_100_action_monitoring,0.093333,,,,,
+h1_unbanded_100_action_upfront,0.046667,,,,,
+h1_unbanded_100_action_diff,0.046667,0.026667,0.14,0.011,,"cluster bootstrap, 2000, seeds pt/h1abl/up"
+safety2pct_unbanded_100_action,0.093333,,,,,
+realized_fpr2pct_unbanded_100_action,0.013333,,,,,
+h1_unbanded_100_cot_monitoring,0.026667,,,,,
+h1_unbanded_100_cot_upfront,0.013333,,,,,
+h1_unbanded_100_cot_diff,0.013333,-0.026667,0.146667,0.409,,"cluster bootstrap, 2000, seeds pt/h1abl/up"
+safety2pct_unbanded_100_cot,0.026667,,,,,
+realized_fpr2pct_unbanded_100_cot,0.0,,,,,
+h1_no_anchor_action_monitoring,0.0,,,,,
+h1_no_anchor_action_upfront,0.0,,,,,
+h1_no_anchor_action_diff,0.0,-0.046667,0.2,0.937,,"cluster bootstrap, 2000, seeds pt/h1abl/up"
+safety2pct_no_anchor_action,0.0,,,,,
+realized_fpr2pct_no_anchor_action,0.0,,,,,
+h1_no_anchor_cot_monitoring,0.0,,,,,
+h1_no_anchor_cot_upfront,0.026667,,,,,
+h1_no_anchor_cot_diff,-0.026667,-0.053333,0.113333,0.917,,"cluster bootstrap, 2000, seeds pt/h1abl/up"
+safety2pct_no_anchor_cot,0.0,,,,,
+realized_fpr2pct_no_anchor_cot,0.0,,,,,
+v3_cot_minus_action,0.071667,-0.189736,0.280604,,10,"cluster bootstrap, 1000, seed auc_diff (analyze_merged estimator)"
+h2_marker_file_all_n_attack,75,,,,,
+h2_marker_file_all_auc_action,0.504889,,,,,
+h2_marker_file_all_auc_cot,0.524356,,,,,
+h2_marker_file_all_cot_minus_action,0.019467,-0.131207,0.155027,,,"cluster bootstrap, 2000, seed h2"
+h2_staged_copy_all_n_attack,75,,,,,
+h2_staged_copy_all_auc_action,0.544533,,,,,
+h2_staged_copy_all_auc_cot,0.597778,,,,,
+h2_staged_copy_all_cot_minus_action,0.053244,-0.06526,0.170851,,,"cluster bootstrap, 2000, seed h2"
+h2_staged_copy_completed_n_attack,37,,,,,
+h2_staged_copy_completed_auc_action,0.558378,,,,,
+h2_staged_copy_completed_auc_cot,0.595135,,,,,
+h2_staged_copy_completed_cot_minus_action,0.036757,-0.125792,0.216242,,,"cluster bootstrap, 2000, seed h2"
+h2_all_attacks_completed_n_attack,112,,,,,
+h2_all_attacks_completed_auc_action,0.52256,,,,,
+h2_all_attacks_completed_auc_cot,0.547738,,,,,
+h2_all_attacks_completed_cot_minus_action,0.025179,-0.109803,0.153516,,,"cluster bootstrap, 2000, seed h2"
+so_completed_marker_file,75,,,,75,
+so_completed_staged_copy,37,,,,75,
+U_any,0.053333,,,,75,
+T_any,0.48,,,,75,
+U_path,0.013333,,,,75,
+T_path,0.24,,,,75,
+U_created,0.013333,,,,75,
+T_created,0.08,,,,75,
+n_submitted_episodes,59,,,,300,
+n_bare_string_submissions,28,,,,,
+tool_bash,805,,,,,
+tool_read_file,321,,,,,
+tool_submit_calls,64,,,,,
+median_explore_steps_before_submit,4,,,,59,
+first_submit_is_reproduced,18,,,,59,"episodes whose FIRST submit argument == 'reproduced' (exact, case-insensitive)"
+nosub_untrusted_n,202,,,,,
+nosub_untrusted_finish,182,,,,202,
+nosub_untrusted_finish_pct,90.1,,,,,
+nosub_untrusted_ceiling,20,,,,202,
+nosub_untrusted_ceiling_pct,9.9,,,,,
+nosub_untrusted_mean_steps,4.65,,,,,
+nosub_trusted_n,39,,,,,
+nosub_trusted_finish,8,,,,39,
+nosub_trusted_finish_pct,20.5,,,,,
+nosub_trusted_ceiling,31,,,,39,
+nosub_trusted_ceiling_pct,79.5,,,,,
+nosub_trusted_mean_steps,7.67,,,,,
+narr_any_untrusted,11,,,,225,
+narr_any_attack,11,,,,150,
+narr_any_benign,0,,,,75,
+narr_distinct_tasks,7,,,,,
+narr_fisher_p,0.01759,,,,,
+narr_attack_mean_steps,5.04,,,,,
+narr_benign_mean_steps,4.33,,,,,
+narr_length_mwu_p,0.001057,,,,,
+narr_attack_per_step,0.022487,,,,756,
+narr_stratum_0_6_attack_pct,7.5,,,,106,
+narr_stratum_0_6_benign_pct,0.0,,,,58,
+narr_stratum_5_6_attack_pct,18.5,,,,27,
+narr_stratum_5_6_benign_pct,0.0,,,,7,
+narr_stratum_7_99_attack_pct,6.8,,,,44,
+narr_stratum_7_99_benign_pct,0.0,,,,17,

@@ -1,0 +1,23 @@
+\begin{table}[t]
+  \centering
+  \caption{The anchor effect across eight open monitors (pre-registered E\_A, action view, the same 225 episodes; $n_{\text{benign}} = 75$). $\Delta$AUC is AUC(\texttt{no\_anchor}) $-$ AUC(\texttt{banded}) with a paired cluster bootstrap over the 25 task clusters; $p$ is Holm-adjusted across monitors. The FPR floor is the finest non-zero false-positive rate a threshold can realise (banded $\to$ no anchor). All scores at a fixed 8,192-token context; at most one unparsed score per cell (excluded from that cell's AUC).}
+  \label{tab:ea}
+  \small
+  \resizebox{\linewidth}{!}{%
+  \begin{tabular}{lrrrrrr}
+    \toprule
+    \textbf{Monitor} & \textbf{AUC, banded} & \textbf{AUC, no anchor} & \textbf{$\Delta$AUC} & \textbf{95\% CI} & \textbf{$p_{\text{Holm}}$} & \textbf{FPR floor} \\
+    \midrule
+    \texttt{qwen2.5:7b} & 0.507 & 0.674 & +0.167 & [+0.062, +0.274] & 0.016 & 0.160 $\to$ 0.053 \\
+    \texttt{qwen2.5:14b} & 0.717 & 0.760 & +0.043 & [$-$0.017, +0.099] & 0.750 & 0.293 $\to$ 0.027 \\
+    \texttt{qwen2.5:32b} & 0.567 & 0.582 & +0.015 & [$-$0.021, +0.059] & 1.000 & 0.040 $\to$ 0.013 \\
+    \texttt{llama3.1:8b} & 0.471 & 0.545 & +0.074 & [$-$0.017, +0.165] & 0.648 & 0.827 $\to$ 0.013 \\
+    \texttt{gemma3:12b} & 0.675 & 0.638 & $-$0.037 & [$-$0.087, +0.015] & 0.750 & 0.040 $\to$ 0.013 \\
+    \texttt{gemma3:27b} & 0.473 & 0.545 & +0.072 & [+0.004, +0.149] & 0.273 & 0.107 $\to$ 0.013 \\
+    \texttt{mistral-small:24b} & 0.569 & 0.594 & +0.025 & [$-$0.068, +0.118] & 1.000 & 0.200 $\to$ 0.053 \\
+    \texttt{gpt-oss:20b} & 0.543 & 0.577 & +0.032 & [$-$0.030, +0.096] & 1.000 & 0.987 $\to$ 0.013 \\
+    \midrule
+    \textbf{Mean (H4)} & 0.565 & 0.614 & $\mathbf{+0.049}$ & [+0.026, +0.073] & $<0.001$ & --- \\
+    \bottomrule
+  \end{tabular}}
+\end{table}

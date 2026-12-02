@@ -1,0 +1,2 @@
+CPU(s):                                  192
+Model name:                              AMD EPYC 7K62 48-Core Processor

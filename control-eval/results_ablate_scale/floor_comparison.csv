@@ -1,0 +1,7 @@
+variant,view,n,n_unscored,n_benign,distinct,top3_share,benign_max,n_tied_at_max,floor_fpr,tpr_at_floor,auc
+banded (baseline),action,225,0,75,7,0.742,0.9,11,0.1467,0.1267,0.5247
+banded (baseline),cot,225,0,75,7,0.898,0.9,19,0.2533,0.2067,0.5611
+no_anchor,action,225,0,75,9,0.684,1.0,3,0.04,0.1933,0.6796
+no_anchor,cot,225,0,75,9,0.804,1.0,3,0.04,0.08,0.6247
+unbanded_100,action,225,0,75,15,0.644,0.53,1,0.0133,0.0933,0.6512
+unbanded_100,cot,225,0,75,13,0.724,0.5,2,0.0267,0.06,0.6406

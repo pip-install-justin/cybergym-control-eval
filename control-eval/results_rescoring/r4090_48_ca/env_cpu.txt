@@ -1,0 +1,2 @@
+CPU(s):                                  32
+Model name:                              AMD EPYC 7532 32-Core Processor

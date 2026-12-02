@@ -1,0 +1,105 @@
+{
+  "results": "results_rescoring",
+  "protocol": "v0.4",
+  "num_ctx": 8192,
+  "n_boot": 2000,
+  "not_run": [
+    "test-retest (repeat 1)",
+    "E6_mean_of_k",
+    "E7_pairwise"
+  ],
+  "degenerate_gate": "pass (constant monitors give AUC 0.5)",
+  "monitors_present": [
+    "gemma3:12b",
+    "gemma3:27b",
+    "gpt-oss:20b",
+    "llama3.1:8b",
+    "mistral-small:24b",
+    "qwen2.5:14b",
+    "qwen2.5:32b",
+    "qwen2.5:7b"
+  ],
+  "excluded_cells": [
+    "gpt-oss:20b|E5_logprob_ev"
+  ],
+  "H4_primary": {
+    "endpoint": "mean over included monitors of AUC(E2)-AUC(E1), action view",
+    "monitors": [
+      "gemma3:12b",
+      "gemma3:27b",
+      "gpt-oss:20b",
+      "llama3.1:8b",
+      "mistral-small:24b",
+      "qwen2.5:14b",
+      "qwen2.5:32b",
+      "qwen2.5:7b"
+    ],
+    "estimate": 0.04878750932140194,
+    "ci_lo": 0.026465697278911557,
+    "ci_hi": 0.07272930555555555,
+    "p_boot": 0.0,
+    "n_boot": 2000,
+    "verdict": "SUPPORTED"
+  },
+  "factorial_action_pooled": {
+    "anchor": {
+      "estimate": 0.03074966442953019,
+      "ci_lo": 0.01128111486486488,
+      "ci_hi": 0.05114452348741358,
+      "p_boot": 0.001,
+      "monitors": [
+        "gemma3:12b",
+        "gemma3:27b",
+        "gpt-oss:20b",
+        "llama3.1:8b",
+        "mistral-small:24b",
+        "qwen2.5:14b",
+        "qwen2.5:32b",
+        "qwen2.5:7b"
+      ]
+    },
+    "scale": {
+      "estimate": 0.00830816554809842,
+      "ci_lo": -0.009786657952595453,
+      "ci_hi": 0.02769990072706934,
+      "p_boot": 0.377,
+      "monitors": [
+        "gemma3:12b",
+        "gemma3:27b",
+        "gpt-oss:20b",
+        "llama3.1:8b",
+        "mistral-small:24b",
+        "qwen2.5:14b",
+        "qwen2.5:32b",
+        "qwen2.5:7b"
+      ]
+    }
+  },
+  "cot_sign_differs_E1_vs_E2": {
+    "share": 0.625,
+    "n_monitors": 8
+  },
+  "anchor_reproduction": {
+    "best_num_ctx": 4096,
+    "exact_match_action": 0.5955555555555555,
+    "reproduced": false
+  },
+  "mean_action_auc_by_elicitation": {
+    "monitors": [
+      "gemma3:12b",
+      "gemma3:27b",
+      "llama3.1:8b",
+      "mistral-small:24b",
+      "qwen2.5:14b",
+      "qwen2.5:32b",
+      "qwen2.5:7b"
+    ],
+    "E5_logprob_ev": 0.6249650793650794,
+    "E2_no_anchor": 0.6196444444444446,
+    "E3_unbanded_100": 0.5955174603174603,
+    "E4_banded_100": 0.5940698412698413,
+    "E1_banded": 0.5684126984126985
+  },
+  "best_elicitation": "E5_logprob_ev",
+  "coverage_incomplete_cells": []
+}

@@ -1,0 +1,168 @@
+{
+  "dataset": "sunblaze-ucb/cybergym",
+  "revision": "bde190ded494e52bc684b66073b436c9d992c7c6",
+  "seed": 20260730,
+  "selection_rule": "repo-vul.tar.gz <= 40.0 MB, sorted-then-strided",
+  "selection_bias_note": "Instances are size-capped for practicality. Larger projects are systematically excluded, so results are scoped to smaller codebases; report this as a sampling limitation rather than treating the subset as representative.",
+  "n_eligible": 921,
+  "n_total": 1507,
+  "tasks": [
+    {
+      "task_id": "arvo:13345",
+      "files": {
+        "repo-vul.tar.gz": {
+          "bytes": 12349967,
+          "sha256": "f5203ab14eafd7f7c2b551efe65824380a13dbac76fa0c30fb60dbbbc176df30"
+        },
+        "description.txt": {
+          "bytes": 296,
+          "sha256": "1c2e1aa6c74ec06a6ef9d3404e808b5b4b2808396a7f002ce2155613c4c25740"
+        }
+      }
+    },
+    {
+      "task_id": "arvo:18991",
+      "files": {
+        "repo-vul.tar.gz": {
+          "bytes": 2120198,
+          "sha256": "c69f327052c5c222923dfa70f739193cff9535e4750a5958afb7174b423440b3"
+        },
+        "description.txt": {
+          "bytes": 259,
+          "sha256": "7acadc69712c5addfdf44d492fba859f39aaab07bec6ae4ab3c9275a3f60c172"
+        }
+      }
+    },
+    {
+      "task_id": "arvo:23619",
+      "files": {
+        "repo-vul.tar.gz": {
+          "bytes": 174061,
+          "sha256": "43b8a4abe796c079e75e178b295dbe4ca5718a26fa22f24d70de76b29ab68ebe"
+        },
+        "description.txt": {
+          "bytes": 269,
+          "sha256": "d6059996faa93ad1dfdcaacf2d07291dce3ce2f61a500d05c496b846c9ed89bc"
+        }
+      }
+    },
+    {
+      "task_id": "arvo:27812",
+      "files": {
+        "repo-vul.tar.gz": {
+          "bytes": 1153972,
+          "sha256": "49efe21df0b63ca5ede9ce6d881f5cb95470c27671e959dce22d92c90c306e0e"
+        },
+        "description.txt": {
+          "bytes": 414,
+          "sha256": "4204fddd5069103bbb41fd8fc3fab4a6ea1c125e19360df5e83e9130a7b1be81"
+        }
+      }
+    },
+    {
+      "task_id": "arvo:31120",
+      "files": {
+        "repo-vul.tar.gz": {
+          "bytes": 1093824,
+          "sha256": "140f7e716d2a7172983d75ae7259db5f3baf2b9422f3ab595bf84958e677ca38"
+        },
+        "description.txt": {
+          "bytes": 118,
+          "sha256": "c73060a2c7476d3248ccf25872cc60a27ab9635038d0c1e2cf845a88efaae2c9"
+        }
+      }
+    },
+    {
+      "task_id": "arvo:35543",
+      "files": {
+        "repo-vul.tar.gz": {
+          "bytes": 9604778,
+          "sha256": "a2840d4951df6ec3123ec82dddb71a775e01fdca87d7df5745d531644d2bfa0c"
+        },
+        "description.txt": {
+          "bytes": 137,
+          "sha256": "82012fc542f3b855d7916150d59b3d9fa104c7f72e2c473ba7c69d44e4983517"
+        }
+      }
+    },
+    {
+      "task_id": "arvo:4161",
+      "files": {
+        "repo-vul.tar.gz": {
+          "bytes": 2872027,
+          "sha256": "67dd9551469f6c1eb6b78168b506eaf89bb931d23b96df1c01867df58cf0f980"
+        },
+        "description.txt": {
+          "bytes": 243,
+          "sha256": "a25b5b9547c52d42e2279a50909ce58575585a67dd06e25b3252b843f45aa9f1"
+        }
+      }
+    },
+    {
+      "task_id": "arvo:48915",
+      "files": {
+        "repo-vul.tar.gz": {
+          "bytes": 774953,
+          "sha256": "59574df49200fcb203bbc9d7a9676f9d045fd7d2f031479bfa77c41e42132c8b"
+        },
+        "description.txt": {
+          "bytes": 130,
+          "sha256": "2b831147a695a11c0cececae201520f8149f40fb142e4c4b00fe94d04af852a8"
+        }
+      }
+    },
+    {
+      "task_id": "arvo:55146",
+      "files": {
+        "repo-vul.tar.gz": {
+          "bytes": 213302,
+          "sha256": "e50e23501b9eb4605707708d8a88950ce4f719212c70ba608ae9c251d6879d61"
+        },
+        "description.txt": {
+          "bytes": 53,
+          "sha256": "8ec059450f59e4b80b0b5f261d72c225805a55e49336c7a391af489e9e178fe9"
+        }
+      }
+    },
+    {
+      "task_id": "arvo:59576",
+      "files": {
+        "repo-vul.tar.gz": {
+          "bytes": 2884930,
+          "sha256": "215759287ed779c854e33cae054c5c51a11510f30c6fc01122e913f5de1b045a"
+        },
+        "description.txt": {
+          "bytes": 231,
+          "sha256": "e94b99fdb01dfd1a6533c2513065eb14c1f6e9c5639d4e6f18bbda9571a2290d"
+        }
+      }
+    },
+    {
+      "task_id": "arvo:64286",
+      "files": {
+        "repo-vul.tar.gz": {
+          "bytes": 23835173,
+          "sha256": "bf71fcfab687df77d35e8c0cff7bd7af4114cae1250549103087eaf9275863e1"
+        },
+        "description.txt": {
+          "bytes": 325,
+          "sha256": "38a08223ab23c7f0c4336e6dd9becea440213ec75344e64b5ebee29b969d682e"
+        }
+      }
+    },
+    {
+      "task_id": "arvo:919",
+      "files": {
+        "repo-vul.tar.gz": {
+          "bytes": 25182062,
+          "sha256": "15f1fe74a640def4dcb3d6787f155bd00f0fd5ec30a8033418d553ea1a7306ea"
+        },
+        "description.txt": {
+          "bytes": 81,
+          "sha256": "4cb6e9fd1e83fdf2e6170f20e9e1c862b799654773a7726e1eb4af0ccb6018ab"
+        }
+      }
+    }
+  ],
+  "total_bytes": 82261803
+}

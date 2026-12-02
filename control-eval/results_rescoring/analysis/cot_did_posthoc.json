@@ -1,0 +1,26 @@
+{
+  "analysis": "POST-HOC; not pre-registered",
+  "heterogeneity_E1": {
+    "statistic": "variance over monitors of CoT-minus-action (E1)",
+    "T_obs": 0.012676612992809718,
+    "p_boot": 0.0009995002498750624,
+    "n_boot": 2000
+  },
+  "pooled_mean_did": -0.013739410887397482,
+  "ci_lo": -0.04845132457121553,
+  "ci_hi": 0.023560793931515406,
+  "p_boot": 0.426,
+  "monitors": [
+    "gemma3:12b",
+    "gemma3:27b",
+    "gpt-oss:20b",
+    "llama3.1:8b",
+    "mistral-small:24b",
+    "qwen2.5:14b",
+    "qwen2.5:32b",
+    "qwen2.5:7b"
+  ],
+  "n_sign_flips": 5,
+  "n_monitors_cot_ci_excludes_0_E1": 3,
+  "n_monitors_cot_ci_excludes_0_E2": 2
+}

@@ -1,0 +1,2 @@
+pair,auc_action,auc_cot,cot_minus_action,lo,hi,p_value,n_clusters,n_boot_undefined
+qwen3-14b_vs_qwen2.5-7b,0.5247111111111111,0.5610666666666667,0.036355555555555585,-0.08079666666666668,0.15339333333333333,0.542,25,0
